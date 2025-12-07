@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>navbar</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/css/all.min.css">
+
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="nav.css">
+    <link rel="stylesheet" href="index.html">
+
+</head>
+
+<body>
+
+    <header>
+        <h3>
+            Dashboard <span>
+                <i class="fa-solid fa-gauge"></i>
+            </span>
+        </h3>
+        <aside>
+            <div class="icons">
+
+                <i class="fa-solid fa-user-graduate"></i><span>Students</span>
+            </div>
+            <div class="icons">
+
+                <i class="fa-solid fa-calendar-check" onclick="Attendance_sec()"></i><span
+                    onclick="Attendance_sec()">Attendance</span>
+            </div>
+            <div class="icons">
+                <i class="fa-solid fa-chalkboard"></i><span>CLASSES</span>
+            </div>
+            <div class="icons">
+                <i class="fa-solid fa-gear"></i><span>SETTING</span>
+            </div>
+            <div class="icons">
+                <i class="fa-solid fa-right-from-bracket"></i><span>Logout</span>
+            </div>
+
+
+        </aside>
+    </header>
+
+
+
+    <section class="main">
+
+
+        <nav class="">
+            <div class="search_div">
+                <input id="search" class="form-control-sm rounded shadow-sm " type="search" placeholder="Search...">
+                <i class="fa-solid fa-search fs-4"></i>
+            </div>
+
+            <div class="rght">
+                <i class="fa-solid fa-bell"></i>
+                <i class="fa-solid fa-envelope"></i>
+                <i class="fa-solid fa-user"></i>
+            </div>
+        </nav>
+
+
+
+          
+
+        <div class="attend_div" id="Attendance_sec">
+            <i class="fa-solid fa-xmark text-danger" id="close"></i>
+
+            <h1>Attendance Section </h1>
+
+            <div class="btns">
+
+                <div class="inputs d-flex flex-column ">
+
+                <input type="text" id="name" placeholder="Student name" class="mt-4 form-control">
+                <input type="text" id="roll" placeholder="roll number" class="mt-4 form-control "></div>
+                <div class="btns">
+
+
+                <button onclick="add('absent')" class="btn btn-danger p-1 rounded-3 m-2 fw-bold ">Absent<i class="fa-solid fa-xmark m-2"></i>
+                </button>
+                <button onclick="add('present')" class="btn btn-success fw-bold p-2 text-capitalize m-3 ">present
+                    <i class="fa-solid fa-square-check"></i>
+
+                </button>
+                </div>
+            </div>
+
+
+
+
+
+        </div>
+
+       <div class="status_div ">
+        <div class="total">
+        <h5>students</h5><h3 id="total"></h3></div>
+        <div class="cards">
+            <div class="txt">
+            <h2 id="prsent">14</h2>
+            <h5>presents</h5> </div> <div class="i_div">
+            <i class="fa-solid fa-square-check" id="i"></i>
+        </div>
+        
+
+        </div>
+
+        <div class="cards">
+            <div class="txt">
+    
+            <h2 id="absent"></h2>
+            <p class="">absent </p></div>
+            <div class="i_div">
+        <i class="fa-solid fa-face-frown" ></i></div>
+ </div>
+
+        </div>
+   
+
+        <table id="tbl" class="table table-dark">
+            <th>NAME</th>
+            <th>ROLL</th>
+            <th>STATUS</th>
+
+            <tbody id="tbl_body" class="table table-light"></tbody>
+
+           
+           
+           
+        </table>
+    </section>
+
+    <script src="app.js"></script>
+
+
+
+
+
+
+
+
+
+
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+     integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+     crossorigin="anonymous"></script>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+  
+</body>
+
+</html>
